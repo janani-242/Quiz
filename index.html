@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizora'26</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+
+<!-- HOME -->
+<div class="page active" id="home">
+<div>
+<h1>Quizora’26</h1>
+<p class="tag">Cinematic Intelligence Challenge</p>
+<button onclick="show('login')">Enter Arena</button>
+</div>
+</div>
+
+<!-- LOGIN -->
+<div class="page" id="login">
+<div class="card">
+<h2>Login</h2>
+<input id="name" placeholder="Enter Name">
+<input id="dob" type="date">
+<button onclick="start()">Unlock Quiz</button>
+</div>
+</div>
+
+<!-- QUIZ -->
+<div class="page" id="quiz">
+<div class="card">
+<div id="timer">Time: 15s</div>
+<h3 id="qtext"></h3>
+<div id="options"></div>
+</div>
+</div>
+
+<!-- RESULT -->
+<div class="page" id="result">
+<div class="card">
+<h2>Score</h2>
+<div id="score"></div>
+<div id="badge"></div>
+<button onclick="showCert()">View Certificate</button>
+</div>
+</div>
+
+<!-- CERT -->
+<div class="page" id="cert">
+
+<div class="certificate" id="certBox">
+
+<div class="top-design"></div>
+<div class="medal"></div>
+
+<div class="logo">Quizora<span>'26</span></div>
+
+<div class="content">
+
+<h1 class="title">CERTIFICATE</h1>
+<div class="sub">OF PARTICIPATION</div>
+
+<p class="desc">PROUDLY PRESENTED FOR COMPLETING QUIZ CHALLENGE</p>
+
+<div class="name" id="cname"></div>
+
+</div>
+
+<div class="trophy t1">🏆</div>
+<div class="trophy t2">🏆</div>
+
+<div class="bottom"></div>
+
+</div>
+
+<button class="download" onclick="downloadCert()">Download Certificate</button>
+
+</div>
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
